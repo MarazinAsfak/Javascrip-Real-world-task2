@@ -1,0 +1,45 @@
+<script>
+
+    let userName ="Ahsan";
+    let balance=50000;
+
+    let atmPin =123456;
+    let choise = 1;//for widthovel
+    let choise2 =2; //for checking 
+    let choise3 =3; //exting
+
+    let finalAmount;
+
+    let userPin = Number(prompt('Enter your Pin'));
+    let choi1 = Number(prompt('if you want to Widhrovel Enter 1 or checking balance 2 or exit 3'));
+    // let choi2 = Number(prompt('if you want to Check your Balance'));
+    // let choi3 = Number(prompt('for exit Enter 3'));
+
+    let amount=Number(prompt('Enter Your Amount'));
+
+
+     if(atmPin == userPin){
+ 
+        if(choi1 == 1){ 
+            finalAmount= amount - balance;
+            alert(`User Name : ${userName} & Your balance : ${finalAmount}/-`);
+        }
+        else if(choi1 == 2){
+         alert(`User Name is : ${userName} & your Current Balance : ${balance}/-`);
+        }
+        else{
+            console.log('Your choice is wrong!');
+        }
+     }
+     else {
+        console.log('Your pin Number is wrong!');
+     }
+
+
+
+
+
+
+
+
+</script>
