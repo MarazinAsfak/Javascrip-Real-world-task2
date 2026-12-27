@@ -32,7 +32,10 @@ let oderderInformations = [
 ]
 
 // here the for of loop 
-
+    let cencenellCount=0;
+    let placedCount=0;
+    let prossingCount=0;    
+// this is for find the the order status and count the order status
  for(let oderderInformation of oderderInformations){
 
     if(oderderInformation.Status == "Order Cancelled"){
@@ -41,7 +44,7 @@ let oderderInformations = [
         console.log(`Product Name : ${oderderInformation.Product}`);
         console.log(`${oderderInformation.Status}`);
         console.log('=================================================================================');
-
+        cencenellCount++;
     }
     else if(oderderInformation.Status == "Order Placed"){
         console.log('========================== Placed Product Details ===============================');
@@ -50,7 +53,8 @@ let oderderInformations = [
         console.log(`${oderderInformation.Status}`);
         console.log(`Price : ${oderderInformation.Price}`);
         console.log('=================================================================================');
-
+        
+        placedCount++;
     }
     else if(oderderInformation.Status == "Order Prossing"){
         console.log('========================== Prossing Product Details ===============================');
@@ -59,5 +63,10 @@ let oderderInformations = [
         console.log(`${oderderInformation.Status}`);
         console.log(`Price : ${oderderInformation.Price}`);
         console.log('=================================================================================');
+        prossingCount++;
     }
  }
+console.log('========================== Order Status Count ===============================');
+ console.log(`Total Cancelled Orders: ${cencenellCount}`);
+ console.log(`Total Placed Orders: ${placedCount}`);
+ console.log(`Total Processing Orders: ${prossingCount}`);
